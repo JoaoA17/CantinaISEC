@@ -1,4 +1,4 @@
-const CACHE = 'cantina-isec-v3';
+const CACHE = 'cantina-isec-v4';
 const shell = ['./', './index.html', './theme.js', './styles.css', './app.mjs', './time.mjs',
   './config.mjs', './menus.json', './manifest.webmanifest', './assets/icon-192.png', './assets/icon-512.png',
   './assets/apple-touch-icon.png', './assets/manrope.woff2', './assets/fraunces.woff2', './assets/hero.webp'];
@@ -33,9 +33,9 @@ self.addEventListener('fetch', event => {
     } catch (error) {
       const cached = await cache.match(request) ?? (request.mode === 'navigate' ? await cache.match('./') : null);
       if (cached && url.pathname.endsWith('/menus.json')) {
-        const headers = new Headers(cached.headers);
-        headers.set('X-Cantina-Cached', '1');
-        return new Response(cached.body, { headers });
+        return new Response(cached.body, {
+          headers: { 'Content-Type': 'application/json; charset=utf-8', 'X-Cantina-Cached': '1' },
+        });
       }
       if (cached) return cached;
       throw error;
