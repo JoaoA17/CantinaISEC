@@ -110,7 +110,20 @@ $('#today').addEventListener('click', () => {
 });
 
 for (const [id, delta] of [['week-prev', -7], ['week-next', 7]]) {
-  $('#' + id).addEventListener('click', () => choose(addDays(selection.day, delta)));
+  $('#' + id).addEventListener('click', () => {
+    const offsetDay = addDays(selection.day, delta);
+    const monday = startOfWeek(offsetDay);
+    const dates = Array.from({ length: 7 }, (_, index) => addDays(monday, index));
+    const preferred = selection.meal;
+    const first = [offsetDay, ...dates].find(day => available(data.days, day, preferred));
+    if (first) {
+      choose(first, preferred);
+      return;
+    }
+    const other = preferred === 'almoco' ? 'jantar' : 'almoco';
+    const alternate = [offsetDay, ...dates].find(day => available(data.days, day, other));
+    choose(alternate ?? offsetDay, alternate ? other : preferred);
+  });
 }
 for (const button of document.querySelectorAll('[data-meal]')) {
   button.innerHTML = icon(button.dataset.meal === 'almoco' ? 'sun' : 'moon') + meals[button.dataset.meal].name;
@@ -122,8 +135,8 @@ function renderWeek(today) {
   const end = addDays(start, 6);
   const otherYear = asDate(end).getUTCFullYear() !== asDate(start).getUTCFullYear();
   const sameMonth = start.slice(0, 7) === end.slice(0, 7);
-  const startText = sameMonth ? asDate(start).getUTCDate() : otherYear ? weekDate.format(asDate(start)) + ' ' + start.slice(0, 4) : weekDate.format(asDate(start));
-  $('#week-range').textContent = startText + ' – ' + weekDate.format(asDate(end)) + ' ' + end.slice(0, 4);
+  const startText = sameMonth ? asDate(start).getUTCDate() : otherYear ? weekDate.format(asDate(start)) + ' de ' + start.slice(0, 4) : weekDate.format(asDate(start));
+  $('#week-range').textContent = startText + ' – ' + weekDate.format(asDate(end)) + ' de ' + end.slice(0, 4);
   const existingFocus = document.activeElement?.dataset.day;
   const buttons = Array.from({ length: 7 }, (_, index) => {
     const day = addDays(start, index);
