@@ -1,4 +1,4 @@
-import { calendar, meals } from './config.mjs';
+import { calendar, lunchEndsAt } from './config.mjs';
 
 export const zone = 'Europe/Lisbon';
 const clock = new Intl.DateTimeFormat('sv-SE', {
@@ -24,9 +24,18 @@ export function startOfWeek(day) {
   return addDays(day, -((asDate(day).getUTCDay() + 6) % 7));
 }
 
-export function isClosed(day) {
+export function weekdays(day) {
+  const monday = startOfWeek(day);
+  return Array.from({ length: 5 }, (_, index) => addDays(monday, index));
+}
+
+export function isWeekend(day) {
   const weekday = asDate(day).getUTCDay();
-  return weekday === 0 || weekday === 6 || calendar.closed.some(([from, to = from]) => day >= from && day <= to);
+  return weekday === 0 || weekday === 6;
+}
+
+export function isClosed(day) {
+  return isWeekend(day) || calendar.closed.some(([from, to = from]) => day >= from && day <= to);
 }
 
 export function available(days, day, meal) {
@@ -34,10 +43,12 @@ export function available(days, day, meal) {
   return entry?.items.length && !entry.closed && !isClosed(day) ? entry : null;
 }
 
-export function selectToday(days, instant) {
+export function initialMeal(days, instant) {
   const { day, time } = localTime(instant);
-  const preferred = time >= meals.almoco.end + ':00' ? 'jantar' : 'almoco';
+  const weekend = isWeekend(day);
+  const date = weekend ? addDays(startOfWeek(day), 7) : day;
+  const preferred = !weekend && time >= lunchEndsAt + ':00' ? 'jantar' : 'almoco';
   const other = preferred === 'almoco' ? 'jantar' : 'almoco';
-  const meal = !available(days, day, preferred) && available(days, day, other) ? other : preferred;
-  return { day, meal };
+  const meal = !available(days, date, preferred) && available(days, date, other) ? other : preferred;
+  return { day: date, meal };
 }

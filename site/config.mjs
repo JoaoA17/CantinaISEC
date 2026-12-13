@@ -1,10 +1,7 @@
 export const sources = {
   food: 'https://www.ipc.pt/acao-social/alimentacao-cantinas-cafetarias/',
 };
-export const meals = {
-  almoco: { name: 'Almoço', end: '14:30' },
-  jantar: { name: 'Jantar' },
-};
+export const lunchEndsAt = '14:30';
 export const calendar = {
   closed: [
     ['2026-10-05'], ['2026-12-01'], ['2026-12-08'],
