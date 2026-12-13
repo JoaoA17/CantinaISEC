@@ -1,5 +1,5 @@
-import { meals, sources, calendar, prices } from './config.mjs';
-import { localTime, asDate, addDays, startOfWeek, isClosed, available, nextMeal, defaultSelection, remainingSeconds, zone } from './time.mjs';
+import { meals, sources } from './config.mjs';
+import { localTime, asDate, addDays, startOfWeek, isClosed, available, selectToday, zone } from './time.mjs';
 
 const $ = selector => document.querySelector(selector);
 const svg = {
@@ -7,7 +7,6 @@ const svg = {
   moon: '<path d="M20.7 14A9 9 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z"/>',
   left: '<path d="m15 6-6 6 6 6"/>',
   right: '<path d="m9 6 6 6-6 6"/>',
-  clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
   soup: '<path d="M3 13h18a7 7 0 0 1-7 6h-4a7 7 0 0 1-7-6Zm5 8h8M8 9c-2-2 2-2 0-5m4 5c-2-2 2-2 0-5m4 5c-2-2 2-2 0-5"/>',
   fish: '<path d="M18 10l3-3v10l-3-3c-3 5-11 5-15-2 4-7 12-7 15-2Z"/><path d="M7.5 11.8h.1"/>',
   meat: '<path d="m9 15-3 3m0 0c-2-1-3 1-2 2s3 0 2-2c2 1 3-1 2-2s-3 0-2 2Z"/><path d="M9 15c-5-4 0-11 6-12 5-1 8 4 5 8-3 4-7 7-11 4Z"/>',
@@ -20,11 +19,8 @@ const icon = name => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
 const dark = matchMedia('(prefers-color-scheme: dark)');
 const shortDay = new Intl.DateTimeFormat('pt-PT', { weekday: 'short', timeZone: 'UTC' });
 const longDay = new Intl.DateTimeFormat('pt-PT', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
-const shortDate = new Intl.DateTimeFormat('pt-PT', { day: 'numeric', month: 'short', timeZone: 'UTC' });
-const weekDate = new Intl.DateTimeFormat('pt-PT', { day: 'numeric', month: 'long', timeZone: 'UTC' });
 const updateFormat = new Intl.DateTimeFormat('pt-PT', { dateStyle: 'short', timeStyle: 'short', timeZone: zone });
 const capitalize = text => text[0].toLocaleUpperCase('pt-PT') + text.slice(1);
-const timeText = text => text.replace(':', 'h');
 
 function node(tag, value, className) {
   const element = document.createElement(tag);
@@ -51,14 +47,13 @@ let error = false;
 let cached = false;
 let selection;
 let manual = false;
-let installPrompt;
 let lastDay;
 
 function updateThemeButton() {
   const isDark = (document.documentElement.dataset.theme ?? (dark.matches ? 'dark' : 'light')) === 'dark';
   $('#theme').innerHTML = icon(isDark ? 'sun' : 'moon');
   $('#theme').setAttribute('aria-label', isDark ? 'Ativar modo claro' : 'Ativar modo escuro');
-  $('meta[name="theme-color"]').content = isDark ? '#26191d' : '#781c35';
+  $('meta[name="theme-color"]').content = isDark ? '#59172e' : '#731931';
   return isDark;
 }
 
@@ -73,28 +68,6 @@ updateThemeButton();
 
 $('#week-prev').innerHTML = icon('left');
 $('#week-next').innerHTML = icon('right');
-$('#reservation-source').href = sources.booking;
-$('#price').textContent = prices[0][1];
-
-function serviceInfo() {
-  const schedule = node('dl', '', 'schedule');
-  for (const [meal, slot] of Object.entries(meals)) {
-    const term = node('dt');
-    term.innerHTML = icon(meal === 'almoco' ? 'sun' : 'moon');
-    term.append(slot.name);
-    schedule.append(term, node('dd', timeText(slot.start) + ' – ' + timeText(slot.end)));
-  }
-  const priceList = node('dl', '', 'price-list');
-  for (const [who, cost] of prices) priceList.append(node('dt', who), node('dd', cost));
-  $('#service-content').append(
-    schedule,
-    link('Calendário oficial ↗', sources.schedule, 'small-link'),
-    details('Preçário', priceList, link('Tabela oficial de preços ↗', sources.prices, 'small-link')),
-    details('Alergénios', node('p', 'O IPC publica um aviso geral sobre alergénios. Para confirmar os ingredientes de um prato, contacta a cantina.'),
-      link('Aviso oficial de alergénios ↗', sources.allergies, 'small-link')),
-  );
-}
-serviceInfo();
 
 function choose(day, meal = selection.meal) {
   selection = { day, meal };
@@ -104,9 +77,10 @@ function choose(day, meal = selection.meal) {
 
 $('#today').addEventListener('click', () => {
   const now = new Date();
-  const { day, time } = localTime(now);
-  const preferred = time >= meals.almoco.end + ':00' ? 'jantar' : 'almoco';
-  choose(day, preferred);
+  manual = false;
+  selection = selectToday(data.days, now);
+  render(now);
+  $('#meal-name').focus({ preventScroll: true });
 });
 
 for (const [id, delta] of [['week-prev', -7], ['week-next', 7]]) {
@@ -132,11 +106,6 @@ for (const button of document.querySelectorAll('[data-meal]')) {
 
 function renderWeek(today) {
   const start = startOfWeek(selection.day);
-  const end = addDays(start, 6);
-  const otherYear = asDate(end).getUTCFullYear() !== asDate(start).getUTCFullYear();
-  const sameMonth = start.slice(0, 7) === end.slice(0, 7);
-  const startText = sameMonth ? asDate(start).getUTCDate() : otherYear ? weekDate.format(asDate(start)) + ' de ' + start.slice(0, 4) : weekDate.format(asDate(start));
-  $('#week-range').textContent = startText + ' – ' + weekDate.format(asDate(end)) + ' de ' + end.slice(0, 4);
   const existingFocus = document.activeElement?.dataset.day;
   const buttons = Array.from({ length: 7 }, (_, index) => {
     const day = addDays(start, index);
@@ -144,14 +113,11 @@ function renderWeek(today) {
     const button = node('button', '', 'day');
     button.type = 'button';
     button.dataset.day = day;
-    const served = Object.keys(meals).some(meal => available(data.days, day, meal));
-    button.dataset.served = String(served);
     button.setAttribute('aria-pressed', String(day === selection.day));
     if (day === today) button.setAttribute('aria-current', 'date');
-    button.setAttribute('aria-label', longDay.format(date) + (served ? ', ementa disponível' : isClosed(day) ? ', encerrada' : ', sem ementa publicada'));
-    const weekday = shortDay.format(date).replace(/[.]/g, '');
-    button.append(node('span', weekday, 'day-name'), node('span', weekday.slice(0, 3), 'day-abbr'),
-      node('strong', String(date.getUTCDate())), node('i'));
+    button.setAttribute('aria-label', longDay.format(date) + (isClosed(day) ? ', cantina encerrada' : ''));
+    const weekday = shortDay.format(date).replace(/[.]/g, '').slice(0, 3);
+    button.append(node('span', weekday), node('strong', String(date.getUTCDate())));
     button.addEventListener('click', () => choose(day));
     return button;
   });
@@ -171,66 +137,51 @@ function dishStyle(label) {
   return 'plate';
 }
 
-function renderDishes(today) {
+function renderDishes() {
   const { day, meal } = selection;
   const content = $('#meal-content');
   const menu = data.days[day]?.[meal];
   const entry = available(data.days, day, meal);
   const closed = menu?.closed || isClosed(day);
+  const wasOpen = content.querySelector('details')?.open;
   content.replaceChildren();
   if (!entry) {
     const empty = node('div', '', 'empty');
-    const title = closed ? 'Cantina encerrada' : 'Ementa indisponível';
-    const reason = closed ? 'Consulta os outros dias ou vê a próxima refeição publicada.' : error ? 'Os dados da ementa estão temporariamente indisponíveis.' : 'Ainda não há uma ementa publicada para esta refeição.';
-    empty.append(node('h3', title), node('p', reason));
-    if (menu?.closed) empty.append(link('Ver aviso no PDF oficial ↗', menu.source));
-    else if (!closed) empty.append(link('Consultar a fonte oficial ↗', sources.food));
+    const title = closed ? 'Cantina encerrada' : error ? 'Ementa indisponível' : 'Sem ementa publicada';
+    empty.append(node('h3', title));
     content.append(empty);
-    return;
+  } else {
+    const dishes = node('dl', '', 'dishes');
+    for (const item of entry.items) {
+      const row = $('#dish-row').content.cloneNode(true);
+      const kind = dishStyle(item.label);
+      row.querySelector('.dish-icon').innerHTML = icon(kind);
+      row.querySelector('.dish-icon').dataset.kind = kind;
+      row.querySelector('.dish-label').textContent = item.label;
+      row.querySelector('dd').textContent = item.text;
+      dishes.append(row);
+    }
+    content.append(dishes);
   }
-  if (day < today) content.append(node('p', 'Ementa de arquivo', 'archive'));
-  const dishes = node('dl', '', 'dishes');
-  for (const item of entry.items) {
-    const row = $('#dish-row').content.cloneNode(true);
-    row.querySelector('.dish-icon').innerHTML = icon(dishStyle(item.label));
-    row.querySelector('.dish-icon').dataset.kind = dishStyle(item.label);
-    row.querySelector('.dish-label').textContent = item.label;
-    row.querySelector('dd').textContent = item.text;
-    dishes.append(row);
-  }
-  const doc = link('PDF original', entry.source, 'pdf-link');
-  doc.insertAdjacentHTML('afterbegin', icon('file'));
-  doc.append(node('span', '↗', 'out'));
   const meta = node('div', '', 'menu-meta');
-  meta.append(doc);
-  if (entry.notes.length) {
+  if (entry || menu?.closed) {
+    const doc = link('PDF original', (entry ?? menu).source, 'pdf-link');
+    doc.insertAdjacentHTML('afterbegin', icon('file'));
+    meta.append(doc);
+  }
+  const info = node('div', '', 'source-info');
+  if (entry?.notes.length) {
     const list = node('ul');
     for (const note of entry.notes) list.append(node('li', note));
-    meta.append(details('Notas da ementa', list));
+    info.append(list);
   }
-  content.append(dishes, meta);
-}
-
-function renderBooking(now) {
-  const { day, meal } = selection;
-  const hasMenu = available(data.days, day, meal);
-  const cutoff = meals[meal].reserve;
-  const context = $('#reservation-context');
-  const today = localTime(now).day;
-  const applicable = hasMenu && day >= today && day >= calendar.from && day <= calendar.to;
-  const seconds = applicable ? remainingSeconds(day, meal, now) : 0;
-  let message = 'Consulta a disponibilidade na plataforma.';
-  if (applicable) {
-    message = seconds ? 'Prazo indicado · ' + (day === today ? 'Hoje' : capitalize(shortDate.format(asDate(day)))) + ', ' + timeText(cutoff)
-      : 'O prazo indicado de ' + timeText(cutoff) + ' terminou.';
-  }
-  if (context.textContent !== message) context.textContent = message;
-  const timer = $('#countdown');
-  timer.hidden = !seconds;
-  if (seconds) {
-    const hours = Math.floor(seconds / 3600);
-    timer.textContent = [hours, Math.floor(seconds / 60) % 60, seconds % 60].map(unit => String(unit).padStart(2, '0')).join(' : ');
-  }
+  info.append(node('p', 'Cantina ISEC é um projeto independente e não oficial.'),
+    link('Fonte oficial · IPC', sources.food));
+  if (data.updatedAt) info.append(node('p', 'Atualizado a ' + updateFormat.format(new Date(data.updatedAt))));
+  const source = details(entry?.notes.length ? 'Notas e fonte' : 'Fonte', info);
+  source.open = Boolean(wasOpen);
+  meta.append(source);
+  content.append(meta);
 }
 
 function renderFreshness(now) {
@@ -241,40 +192,22 @@ function renderFreshness(now) {
   else if (!status || now - Date.parse(status.checkedAt) > 18 * 3600000) warning.textContent = 'A fonte oficial não foi verificada recentemente. A ementa pode estar desatualizada.';
   else warning.textContent = '';
   warning.hidden = !warning.textContent;
-  $('#updated').textContent = data.updatedAt ? 'Ementas atualizadas a ' + updateFormat.format(new Date(data.updatedAt)) : '';
 }
 
 function render(now) {
   const today = localTime(now).day;
   lastDay = today;
-  const upcoming = nextMeal(data.days, now);
-  const isNext = upcoming?.day === selection.day && upcoming.meal === selection.meal;
-  const showDate = capitalize(longDay.format(asDate(selection.day)));
-  $('#hero-date').textContent = '';
-  if (upcoming) {
-    const label = upcoming.day === today ? 'Hoje' : capitalize(longDay.format(asDate(upcoming.day)));
-    const jump = node('button', 'Próxima refeição', 'hero-jump');
-    jump.type = 'button';
-    jump.addEventListener('click', () => {
-      manual = false;
-      selection = defaultSelection(data.days, new Date());
-      render(new Date());
-      $('#meal-name').scrollIntoView({ block: 'nearest' });
-      $('#meal-name').focus({ preventScroll: true });
-    });
-    $('#hero-date').append(jump, node('span', ' · ' + label + ' · ' + meals[upcoming.meal].name));
-  } else {
-    $('#hero-date').textContent = 'Sem próxima ementa publicada';
-  }
-  $('#selection-label').textContent = isNext ? (selection.day === today ? 'Hoje · Próxima refeição' : 'Próxima refeição') : selection.day === today ? 'Hoje' : selection.day < today ? 'Ementa anterior' : 'Ementa';
-  $('#meal-name').textContent = showDate;
+  const selectedDate = asDate(selection.day);
+  const dateText = capitalize(longDay.format(selectedDate));
+  const year = selection.day.slice(0, 4);
+  $('#meal-name').textContent = selection.day.slice(0, 4) === today.slice(0, 4) ? dateText : dateText + ' de ' + year;
   $('#meal-name').tabIndex = -1;
+  $('#today').hidden = selection.day === today;
   for (const button of document.querySelectorAll('[data-meal]')) {
     button.setAttribute('aria-pressed', String(button.dataset.meal === selection.meal));
   }
   renderWeek(today);
-  renderDishes(today);
-  renderBooking(now);
+  renderDishes();
   renderFreshness(now);
 }
 
@@ -291,7 +224,7 @@ async function load() {
   cached = Boolean(menu.value?.cached);
   status = verification.status === 'fulfilled' ? verification.value.payload : null;
   const now = new Date();
-  if (!manual || !selection) selection = defaultSelection(data.days, now);
+  if (!manual || !selection) selection = selectToday(data.days, now);
   render(now);
 }
 
@@ -300,42 +233,21 @@ if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('./sw.js').catch(() => {});
 }
 
-let lastMinute;
 function tick() {
   const now = new Date();
-  const { day, time } = localTime(now);
-  const minute = day + time.slice(0, 5);
+  const { day } = localTime(now);
   if (!manual) {
-    const current = defaultSelection(data.days, now);
+    const current = selectToday(data.days, now);
     if (selection.day !== current.day || selection.meal !== current.meal) {
       selection = current;
       render(now);
       return;
     }
   }
-  if (day !== lastDay || (manual && minute !== lastMinute && Object.values(meals).some(meal => time.startsWith(meal.end)))) {
-    render(now);
-  } else {
-    renderBooking(now);
-    if (minute !== lastMinute) renderFreshness(now);
-  }
-  lastMinute = minute;
+  if (day !== lastDay) render(now);
+  else renderFreshness(now);
 }
-setInterval(tick, 1000);
+setInterval(tick, 30_000);
 addEventListener('online', load);
 addEventListener('offline', tick);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
-
-const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
-$('#install').hidden = Boolean(standalone);
-addEventListener('beforeinstallprompt', event => { event.preventDefault(); installPrompt = event; });
-addEventListener('appinstalled', () => { $('#install').hidden = true; });
-$('#install').addEventListener('click', async () => {
-  if (installPrompt) {
-    const prompt = installPrompt;
-    installPrompt = null;
-    await prompt.prompt();
-  } else {
-    $('#install-help').showModal();
-  }
-});

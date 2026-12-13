@@ -34,30 +34,10 @@ export function available(days, day, meal) {
   return entry?.items.length && !entry.closed && !isClosed(day) ? entry : null;
 }
 
-export function nextMeal(days, instant) {
+export function selectToday(days, instant) {
   const { day, time } = localTime(instant);
-  for (const date of Object.keys(days).filter(date => date >= day).sort()) {
-    for (const [meal, slots] of Object.entries(meals)) {
-      if ((date > day || time < slots.end + ':00') && available(days, date, meal)) {
-        return { day: date, meal };
-      }
-    }
-  }
-  return null;
-}
-
-export function defaultSelection(days, instant) {
-  const { day, time } = localTime(instant);
-  return nextMeal(days, instant) ?? { day, meal: time >= meals.almoco.end + ':00' ? 'jantar' : 'almoco' };
-}
-
-export function deadline(day, time) {
-  // Convert a daytime on the Lisbon calendar into an instant, including the offset on that date.
-  const neutral = Date.parse(day + 'T' + time + ':00Z');
-  const lisbon = localTime(new Date(neutral));
-  return 2 * neutral - Date.parse(lisbon.day + 'T' + lisbon.time + 'Z');
-}
-
-export function remainingSeconds(day, meal, instant) {
-  return Math.max(0, Math.ceil((deadline(day, meals[meal].reserve) - instant.getTime()) / 1000));
+  const preferred = time >= meals.almoco.end + ':00' ? 'jantar' : 'almoco';
+  const other = preferred === 'almoco' ? 'jantar' : 'almoco';
+  const meal = !available(days, day, preferred) && available(days, day, other) ? other : preferred;
+  return { day, meal };
 }

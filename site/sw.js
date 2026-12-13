@@ -1,4 +1,4 @@
-const CACHE = 'cantina-isec-v4';
+const CACHE = 'cantina-isec-v5';
 const shell = ['./', './index.html', './theme.js', './styles.css', './app.mjs', './time.mjs',
   './config.mjs', './menus.json', './manifest.webmanifest', './assets/icon-192.png', './assets/icon-512.png',
   './assets/apple-touch-icon.png', './assets/manrope.woff2', './assets/fraunces.woff2', './assets/hero.webp'];
