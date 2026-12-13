@@ -48,6 +48,7 @@ function details(label, ...children) {
 let data = { days: {} };
 let status = null;
 let error = false;
+let cached = false;
 let selection;
 let manual = false;
 let installPrompt;
@@ -223,7 +224,7 @@ function renderFreshness(now) {
   const warning = $('#freshness');
   if (error) warning.textContent = 'Não foi possível carregar as ementas. Consulta a fonte oficial do IPC.';
   else if (status?.ok === false) warning.textContent = 'A última verificação falhou. As ementas guardadas podem estar desatualizadas.';
-  else if (!navigator.onLine) warning.textContent = 'Estás sem ligação. A ementa guardada pode estar desatualizada.';
+  else if (!navigator.onLine || cached) warning.textContent = 'Estás a ver a ementa guardada, que pode estar desatualizada.';
   else if (!status || now - Date.parse(status.checkedAt) > 18 * 3600000) warning.textContent = 'A fonte oficial não foi verificada recentemente. A ementa pode estar desatualizada.';
   else warning.textContent = '';
   warning.hidden = !warning.textContent;
@@ -267,14 +268,15 @@ function render(now) {
 async function json(path) {
   const response = await fetch(path, { cache: 'no-cache' });
   if (!response.ok) throw new Error('Dados indisponíveis');
-  return response.json();
+  return { payload: await response.json(), cached: response.headers.has('X-Cantina-Cached') };
 }
 
 async function load() {
   const [menu, verification] = await Promise.allSettled([json('menus.json'), json('freshness.json')]);
-  error = menu.status === 'rejected' || !menu.value?.days;
-  if (!error) data = menu.value;
-  status = verification.status === 'fulfilled' ? verification.value : null;
+  error = menu.status === 'rejected' || !menu.value?.payload?.days;
+  if (!error) data = menu.value.payload;
+  cached = Boolean(menu.value?.cached);
+  status = verification.status === 'fulfilled' ? verification.value.payload : null;
   const now = new Date();
   if (!manual || !selection) selection = defaultSelection(data.days, now);
   render(now);
@@ -282,15 +284,7 @@ async function load() {
 
 await load();
 if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('./sw.js').then(async () => {
-    const registration = await navigator.serviceWorker.ready;
-    if (!navigator.serviceWorker.controller) {
-      // Populate the data cache on the first successful visit.
-      const controlled = new Promise(resolve => navigator.serviceWorker.addEventListener('controllerchange', resolve, { once: true }));
-      if (!navigator.serviceWorker.controller) await controlled;
-      if (registration.active) await load();
-    }
-  }).catch(() => {});
+  navigator.serviceWorker.register('./sw.js').catch(() => {});
 }
 
 let lastMinute;

@@ -1,10 +1,14 @@
-const CACHE = 'cantina-isec-v1';
+const CACHE = 'cantina-isec-v3';
 const shell = ['./', './index.html', './theme.js', './styles.css', './app.mjs', './time.mjs',
-  './config.mjs', './manifest.webmanifest', './assets/icon-192.png', './assets/icon-512.png',
+  './config.mjs', './menus.json', './manifest.webmanifest', './assets/icon-192.png', './assets/icon-512.png',
   './assets/apple-touch-icon.png', './assets/manrope.woff2', './assets/fraunces.woff2', './assets/hero.webp'];
 
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(shell)));
+  event.waitUntil((async () => {
+    const cache = await caches.open(CACHE);
+    await cache.addAll(shell);
+    try { await cache.add('./freshness.json'); } catch { /* The warning covers missing status. */ }
+  })());
 });
 
 self.addEventListener('activate', event => {
@@ -24,10 +28,15 @@ self.addEventListener('fetch', event => {
     const cache = await caches.open(CACHE);
     try {
       const response = await fetch(request);
-      if (response.ok) await cache.put(request, response.clone());
+      if (response.ok) await cache.put(request, response.clone()).catch(() => {});
       return response;
     } catch (error) {
       const cached = await cache.match(request) ?? (request.mode === 'navigate' ? await cache.match('./') : null);
+      if (cached && url.pathname.endsWith('/menus.json')) {
+        const headers = new Headers(cached.headers);
+        headers.set('X-Cantina-Cached', '1');
+        return new Response(cached.body, { headers });
+      }
       if (cached) return cached;
       throw error;
     }
