@@ -35,21 +35,21 @@ let selection;
 let manual = false;
 let lastDay;
 
-function updateThemeButton() {
-  const isDark = (document.documentElement.dataset.theme ?? (dark.matches ? 'dark' : 'light')) === 'dark';
-  $('#theme').textContent = isDark ? 'Modo claro' : 'Modo escuro';
-  $('meta[name="theme-color"]').content = isDark ? '#59172e' : '#731931';
-  return isDark;
+function updateThemeSelector() {
+  const theme = document.documentElement.dataset.theme ?? (dark.matches ? 'dark' : 'light');
+  const option = $('#theme input[value="' + theme + '"]');
+  if (option) option.checked = true;
+  $('meta[name="theme-color"]').content = theme === 'dark' ? '#59172e' : '#731931';
 }
 
-$('#theme').addEventListener('click', () => {
-  const value = updateThemeButton() ? 'light' : 'dark';
+$('#theme').addEventListener('change', event => {
+  const value = event.target.value;
   document.documentElement.dataset.theme = value;
   try { localStorage.setItem('cantina-theme', value); } catch { /* Optional persistence. */ }
-  updateThemeButton();
+  updateThemeSelector();
 });
-dark.addEventListener('change', updateThemeButton);
-updateThemeButton();
+dark.addEventListener('change', updateThemeSelector);
+updateThemeSelector();
 
 function choose(day, meal = selection.meal) {
   selection = { day, meal };

@@ -9,16 +9,19 @@
   <link rel="icon" href="assets/icon-192.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=7">
   <script src="theme.js"></script>
-  <script type="module" src="app.mjs"></script>
+  <script type="module" src="app.mjs?v=7"></script>
 </head>
 <body>
   <a class="skip" href="#ementa">Saltar para a ementa</a>
   <header class="banner">
     <div class="wrap banner-inner">
       <h1>Ementa da Cantina</h1>
-      <button id="theme" type="button">Modo escuro</button>
+      <fieldset id="theme" aria-label="Tema">
+        <label><input type="radio" name="theme" value="light"><span>Claro</span></label>
+        <label><input type="radio" name="theme" value="dark"><span>Escuro</span></label>
+      </fieldset>
     </div>
   </header>
   <main class="wrap" id="ementa">
