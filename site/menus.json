@@ -1,0 +1,985 @@
+{
+  "updatedAt": "2026-12-13T20:19:57+00:00",
+  "days": {
+    "2026-10-26": {
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Lentilhas"
+          },
+          {
+            "label": "Peixe",
+            "text": "Salmão assado com molho de laranja, arroz de pimento e brócolos cozidos"
+          },
+          {
+            "label": "Carne",
+            "text": "Strogonoff de frango (natas e cogumelos), massa esparguete e brócolos cozidos"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Bife de seitan de cebolada, arroz de pimento e brócolos cozidos"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/10/Ementa-Semanal_Jantar_26-a-30-de-outubro.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    },
+    "2026-10-27": {
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Creme cenoura e aipo"
+          },
+          {
+            "label": "Peixe",
+            "text": "Atum estufado com cogumelos, massa fusilli e salada mista"
+          },
+          {
+            "label": "Carne",
+            "text": "Coxa de frango assada, arroz de ervilhas e salada mista"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Grão-de-bico à Gomes de Sá e salada mista"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/10/Ementa-Semanal_Jantar_26-a-30-de-outubro.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    },
+    "2026-10-28": {
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Acelga"
+          },
+          {
+            "label": "Peixe",
+            "text": "Solha assada com cebolada, arroz branco e salada mista"
+          },
+          {
+            "label": "Carne",
+            "text": "Grelhada mista (febra, entremeada e salsicha de porco), feijão-preto estufado, arroz branco e salada mista"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Chilli vegetariano (feijão-vermelho, soja e milho), arroz branco e salada mista"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/10/Ementa-Semanal_Jantar_26-a-30-de-outubro.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    },
+    "2026-10-29": {
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Espinafres"
+          },
+          {
+            "label": "Peixe",
+            "text": "Carapau grelhado com molho à espanhola, batata cozida e salada mista"
+          },
+          {
+            "label": "Carne",
+            "text": "Alheira assada, batata frita e salada mista"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Soja grossa à portuguesa e salada mista"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/10/Ementa-Semanal_Jantar_26-a-30-de-outubro.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    },
+    "2026-10-30": {
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Feijão-manteiga e couve-lombarda"
+          },
+          {
+            "label": "Peixe",
+            "text": "Hambúrguer de pescada à Zé do Pipo, puré de batata e salada mista"
+          },
+          {
+            "label": "Carne",
+            "text": "Bolonhesa de carne de porco, massa esparguete e salada mista"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Bolonhesa de soja, massa esparguete e salada mista"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/10/Ementa-Semanal_Jantar_26-a-30-de-outubro.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    },
+    "2026-11-02": {
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Feijão-verde"
+          },
+          {
+            "label": "Peixe",
+            "text": "Tibornada de tentáculos de pota e salada mista"
+          },
+          {
+            "label": "Carne",
+            "text": "Almôndegas de aves estufadas em molho de tomate, massa esparguete e salada mista"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Seitan salteado com legumes (pimento e curgete), massa esparguete e salada mista"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/10/Ementa-Semanal_Jantar_2-a-6-de-novembro.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    },
+    "2026-11-03": {
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Camponesa (batata, curgete, cenoura, couve-lombarda, feijão-manteiga e nabo)"
+          },
+          {
+            "label": "Peixe",
+            "text": "Massa de atum primaveril (cenoura, ervilha e milho) e salada mista"
+          },
+          {
+            "label": "Carne",
+            "text": "Costeleta de porco estufada, arroz de legumes (couve, milho e cenoura) e salada mista"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Pataniscas de grão-de-bico, arroz de legumes (couve, milho e cenoura) e salada mista"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/10/Ementa-Semanal_Jantar_2-a-6-de-novembro.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    },
+    "2026-11-04": {
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Caldo verde"
+          },
+          {
+            "label": "Peixe",
+            "text": "Feijoada de marisco (feijão-branco), arroz branco e salada mista"
+          },
+          {
+            "label": "Carne",
+            "text": "Bifinhos de frango com cogumelos, arroz branco e salada mista"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Caril de soja grossa, arroz branco e salada mista"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/10/Ementa-Semanal_Jantar_2-a-6-de-novembro.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    },
+    "2026-11-05": {
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Creme de abóbora"
+          },
+          {
+            "label": "Peixe",
+            "text": "Red fish assado, batata cozida e salada mista"
+          },
+          {
+            "label": "Carne",
+            "text": "Carne de porco à portuguesa e salada mista"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Ervilhas e rebentos de soja à Brás, e salada mista"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/10/Ementa-Semanal_Jantar_2-a-6-de-novembro.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    },
+    "2026-11-06": {
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Alho-francês"
+          },
+          {
+            "label": "Peixe",
+            "text": "Arroz de peixe (tamboril, pescada e abrótea) e brócolos cozidos"
+          },
+          {
+            "label": "Carne",
+            "text": "Frango à passarinho, arroz de feijão-manteiga e brócolos cozidos"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Filetes de tofu, arroz de feijão-manteiga e brócolos cozidos"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/10/Ementa-Semanal_Jantar_2-a-6-de-novembro.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    },
+    "2026-11-09": {
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Creme de cenoura e aipo"
+          },
+          {
+            "label": "Peixe",
+            "text": "Carapau frito, feijão-frade ensalsado e salada mista"
+          },
+          {
+            "label": "Carne",
+            "text": "Lasanha de carne de porco e salada mista"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Pimento recheado com feijão-branco, batata assada e salada mista"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/11/Ementa-Semanal_Jantar_9-a-13-de-novembro.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    },
+    "2026-11-10": {
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Grão-de-bico e espinafres"
+          },
+          {
+            "label": "Peixe",
+            "text": "Massada de marisco e legumes cozidos (couve-flor, brócolos e cenoura baby)"
+          },
+          {
+            "label": "Carne",
+            "text": "Coxa de frango assada, arroz de pimento e legumes cozidos (couve-flor, brócolos e cenoura baby)"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Lasanha de ervilhas e legumes (curgete, cenoura e alho-francês), e legumes cozidos (couve-flor, brócolos e cenoura baby)"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/11/Ementa-Semanal_Jantar_9-a-13-de-novembro.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    },
+    "2026-11-11": {
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Creme de couve-flor"
+          },
+          {
+            "label": "Peixe",
+            "text": "Salada russa de atum e ovo, e salada mista"
+          },
+          {
+            "label": "Carne",
+            "text": "Massa fusilli carbonara (fiambre, bacon, cogumelos e natas), e salada mista"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Bife de seitan de cebolada, batata a murro e salada mista"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/11/Ementa-Semanal_Jantar_9-a-13-de-novembro.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    },
+    "2026-11-12": {
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Primaveril (macedónia)"
+          },
+          {
+            "label": "Peixe",
+            "text": "Raia de coentrada, arroz branco e brócolos cozidos"
+          },
+          {
+            "label": "Carne",
+            "text": "Bifinhos de frango com cogumelos, arroz branco e brócolos cozidos"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Rancho vegetariano (grão-de-bico, massa, couve e enchido vegetariano) e brócolos cozidos"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/11/Ementa-Semanal_Jantar_9-a-13-de-novembro.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    },
+    "2026-11-13": {
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Vianense"
+          },
+          {
+            "label": "Peixe",
+            "text": "Lasanha de abrótea e alho-francês, e salada mista"
+          },
+          {
+            "label": "Carne",
+            "text": "Jardineira de carnes mistas (porco e vaca) e salada mista"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Soja grossa à portuguesa (pickles e azeitonas) e salada mista"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/11/Ementa-Semanal_Jantar_9-a-13-de-novembro.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    },
+    "2026-11-16": {
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Ervilhas"
+          },
+          {
+            "label": "Peixe",
+            "text": "Carapau grelhado com molho à espanhola, batata cozida e brócolos cozidos"
+          },
+          {
+            "label": "Carne",
+            "text": "Febra de porco estufada, puré de batata e brócolos cozidos"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Seitan estufado com curgete, batata cozida brócolos cozidos"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/11/Ementa-Semanal_Jantar_16-a-20-de-novembro.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    },
+    "2026-11-17": {
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Creme de alho-francês"
+          },
+          {
+            "label": "Peixe",
+            "text": "Raia frita, arroz de tomate e salada mista"
+          },
+          {
+            "label": "Carne",
+            "text": "Feijoada de carne de porco com enchidos, arroz branco e salada mista"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Curgete recheada com feijão-frade, arroz de tomate e salada mista"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/11/Ementa-Semanal_Jantar_16-a-20-de-novembro.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    },
+    "2026-11-18": {
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Couve coração-de-boi"
+          },
+          {
+            "label": "Peixe",
+            "text": "Solha assada com crosta de broa e salsa, batata a murro e salada mista"
+          },
+          {
+            "label": "Carne",
+            "text": "Arroz de frango com enchidos e salada mista"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Caril de grão-de-bico com maçã, arroz branco e salada mista"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/11/Ementa-Semanal_Jantar_16-a-20-de-novembro.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    },
+    "2026-11-19": {
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Grelos"
+          },
+          {
+            "label": "Peixe",
+            "text": "Hambúrguer de pescada assado em cama couve e bacon, batata assada e salada mista"
+          },
+          {
+            "label": "Carne",
+            "text": "Coxa de frango assada, arroz de ervilhas e salada mista"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Salada de cuscuz com feijão-manteiga e pimento, e salada mista"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/11/Ementa-Semanal_Jantar_16-a-20-de-novembro.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    },
+    "2026-11-20": {
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Cenoura"
+          },
+          {
+            "label": "Peixe",
+            "text": "Arroz de peixe (tamboril, pescada, abrótea) e legumes cozidos (couve-de-bruxelas e cenoura baby)"
+          },
+          {
+            "label": "Carne",
+            "text": "Massa fusilli carbonara (fiambre, bacon, cogumelos e natas) e legumes cozidos (couve- de-bruxelas e cenoura baby)"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Tofu grelhado com gengibre e molho de soja, arroz de ervilhas e legumes cozidos (couve- de-bruxelas e cenoura baby)"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/11/Ementa-Semanal_Jantar_16-a-20-de-novembro.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    },
+    "2026-12-14": {
+      "almoco": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Creme de cenoura e aipo"
+          },
+          {
+            "label": "Peixe",
+            "text": "Robalo assado, batata assada com ervas e salada mista"
+          },
+          {
+            "label": "Carne",
+            "text": "Alheira assada, batata frita e salada mista"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Carbonara de lentilhas (massa macarronete, cogumelos e natas vegetais) e salada mista"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/12/Ementa-Semanal_Almoco_14-a-18-de-dezembro_ISEC.ESEC_.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      },
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Creme de cenoura e aipo"
+          },
+          {
+            "label": "Peixe",
+            "text": "Bacalhau à Brás e salada mista"
+          },
+          {
+            "label": "Carne",
+            "text": "Hambúrguer de aves estufado, arroz de ervilhas e salada mista"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Pimento recheado com feijão-branco, arroz de ervilhas e salada mista"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/12/Ementa-Semanal_Jantar_14-a-18-de-dezembro_ISEC.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    },
+    "2026-12-15": {
+      "almoco": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Primaveril (macedónia)"
+          },
+          {
+            "label": "Peixe",
+            "text": "Feijoada de lulas, arroz branco e salada mista"
+          },
+          {
+            "label": "Carne",
+            "text": "Almôndegas de aves estufadas em molho de tomate, massa esparguete e salada mista"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Feijão-frade salteado com rebentos de soja e pimento, massa esparguete e salada mista"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/12/Ementa-Semanal_Almoco_14-a-18-de-dezembro_ISEC.ESEC_.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      },
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Primaveril (macedónia)"
+          },
+          {
+            "label": "Peixe",
+            "text": "Massada de marisco e salada mista"
+          },
+          {
+            "label": "Carne",
+            "text": "Lasanha de carne de porco e salada mista"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Salada de cuscuz, feijão-vermelho e pimento e salada mista"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/12/Ementa-Semanal_Jantar_14-a-18-de-dezembro_ISEC.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    },
+    "2026-12-16": {
+      "almoco": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Couve coração-de-boi"
+          },
+          {
+            "label": "Peixe",
+            "text": "Carapau frito, salada de feijão-frade ensalsada e salada mista"
+          },
+          {
+            "label": "Carne",
+            "text": "Entrecosto de porco assado, arroz de feijão-manteiga e salada mista"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Seitan de cebolada, arroz de feijão-manteiga e salada mista"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/12/Ementa-Semanal_Almoco_14-a-18-de-dezembro_ISEC.ESEC_.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      },
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Couve coração-de-boi"
+          },
+          {
+            "label": "Peixe",
+            "text": "Dourada assada, arroz de pimento e legumes cozidos (couve-flor, brócolos e cenoura baby)"
+          },
+          {
+            "label": "Carne",
+            "text": "Costeleta de porco estufada, arroz de pimento e legumes cozidos (couve-flor, brócolos e cenoura baby)"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Jardineira de soja e legumes cozidos (couve-flor, brócolos e cenoura baby)"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/12/Ementa-Semanal_Jantar_14-a-18-de-dezembro_ISEC.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    },
+    "2026-12-17": {
+      "almoco": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Grão-de-bico e espinafres"
+          },
+          {
+            "label": "Peixe",
+            "text": "Red fish assado, batata assada e salada mista"
+          },
+          {
+            "label": "Carne",
+            "text": "Feijoada de carne de porco com enchidos, arroz branco e salada mista"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Caril de soja grossa, arroz branco e salada mista"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/12/Ementa-Semanal_Almoco_14-a-18-de-dezembro_ISEC.ESEC_.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      },
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Grão-de-bico e espinafres"
+          },
+          {
+            "label": "Peixe",
+            "text": "Filete de pescada frito, arroz de tomate e salada mista"
+          },
+          {
+            "label": "Carne",
+            "text": "Lombo de porco com molho de ananás, batata assada e salada mista"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Pataniscas de grão-de-bico, arroz de tomate e salada mista"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/12/Ementa-Semanal_Jantar_14-a-18-de-dezembro_ISEC.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    },
+    "2026-12-18": {
+      "almoco": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Creme de couve-flor"
+          },
+          {
+            "label": "Peixe",
+            "text": "Migas de bacalhau com crosta de broa e salsa, batata a murro e salada mista"
+          },
+          {
+            "label": "Carne",
+            "text": "Carne de porco à portuguesa (pickles e azeitonas) e salada mista"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Grão-de-bico à Brás e salada mista"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/12/Ementa-Semanal_Almoco_14-a-18-de-dezembro_ISEC.ESEC_.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      },
+      "jantar": {
+        "items": [
+          {
+            "label": "Sopa*",
+            "text": "Creme de couve-flor"
+          },
+          {
+            "label": "Peixe",
+            "text": "Perca assada com molho de coentros e alho, batata assada e brócolos cozidos"
+          },
+          {
+            "label": "Carne",
+            "text": "Frango guisado com ervilhas, massa esparguete e brócolos cozidos"
+          },
+          {
+            "label": "Vegetariano",
+            "text": "Bolonhesa de soja, massa esparguete e brócolos cozidos"
+          },
+          {
+            "label": "Sobremesa",
+            "text": "1 peça de fruta ou doce"
+          }
+        ],
+        "source": "https://www.ipc.pt/wp-content/uploads/2026/12/Ementa-Semanal_Jantar_14-a-18-de-dezembro_ISEC.pdf",
+        "notes": [
+          "O Menu Social é composto por sopa, pão, prato principal (carne ou peixe ou vegetariano) e uma sobremesa (doce ou fruta);",
+          "As ementas publicadas no site dos SAS UPCoimbra poderão sofrer alterações em qualquer momento, sem aviso prévio aos utilizadores das Cantinas SAS UPCoimbra, por motivos de força maior ou operacionais;",
+          "A ementa publicada é garantida até à rutura de stock. Em caso de rutura de stock, será sempre disponibilizada uma refeição de substituição, nomeadamente: Carne: alheira, panado de frango, rissóis de carne e hambúrguer de porco ou de frango. Peixe: filetes de pescada panados, rissóis de peixe e atum. Vegetariano: preparação à base de leguminosas ou soja salteada e hambúrguer de grão-de- bico;",
+          "*As sopas são confecionadas com baixo teor de sal, de acordo com o recomendado, por protocolo, pela entidade de saúde pública local (projeto sopa.com); **Picante disponível na linha self."
+        ]
+      }
+    }
+  }
+}

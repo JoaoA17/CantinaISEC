@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Almoço e jantar na cantina do ISEC. Consulta as ementas, horários e prazos de reserva.">
+  <meta name="theme-color" content="#781c35">
+  <title>Cantina ISEC · Ementas</title>
+  <link rel="icon" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js"></script>
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#ementa">Saltar para a ementa</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a href="./" class="brand"><img src="assets/icon-192.png" width="38" height="38" alt=""><span>Cantina <b>ISEC</b></span></a>
+      <nav class="top-actions" aria-label="Navegação principal">
+        <a class="top-info" href="#informacoes">Informações</a>
+        <button id="theme" class="icon-button" type="button" aria-label="Ativar modo escuro" title="Alterar tema"></button>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="ementa">
+    <section class="hero" aria-labelledby="heading">
+      <div class="hero-content">
+        <span class="hero-tag">Coimbra · Campus do ISEC</span>
+        <h1 id="heading">Ementa da cantina</h1>
+        <p id="hero-date">A consultar a ementa oficial…</p>
+      </div>
+      <div class="hero-visual" aria-hidden="true"></div>
+    </section>
+    <p id="freshness" class="notice" role="status" hidden></p>
+    <section class="week" aria-label="Consultar a semana">
+      <div class="week-header">
+        <div class="week-context">
+          <span class="week-label">Ementa semanal</span>
+          <strong id="week-range">A carregar…</strong>
+        </div>
+        <div class="week-actions">
+          <button type="button" class="quiet" id="today">Hoje</button>
+          <button type="button" class="icon-button" id="week-prev" aria-label="Semana anterior"></button>
+          <button type="button" class="icon-button" id="week-next" aria-label="Semana seguinte"></button>
+        </div>
+      </div>
+      <div class="days" id="days" aria-label="Dias da semana"></div>
+    </section>
+    <div class="layout">
+      <section class="menu" aria-labelledby="meal-name">
+        <div class="menu-header">
+          <div class="selection">
+            <p class="eyebrow" id="selection-label"></p>
+            <h2 id="meal-name" aria-live="polite">Ementa</h2>
+          </div>
+          <div class="meal-switch" role="group" aria-label="Tipo de refeição">
+            <button type="button" data-meal="almoco" aria-pressed="false">Almoço</button>
+            <button type="button" data-meal="jantar" aria-pressed="false">Jantar</button>
+          </div>
+        </div>
+        <div id="meal-content" aria-live="polite"></div>
+        <noscript><p>Ativa o JavaScript para consultar a ementa ou <a href="https://www.ipc.pt/acao-social/alimentacao-cantinas-cafetarias/">abre a página oficial de alimentação</a>.</p></noscript>
+      </section>
+      <aside class="sidebar" id="informacoes" aria-label="Reserva e informações da cantina">
+        <section class="booking" aria-labelledby="booking-title">
+          <div class="booking-top">
+            <h2 id="booking-title">Reserva da refeição</h2>
+            <span class="price" id="price"></span>
+          </div>
+          <p id="reservation-context"></p>
+          <div id="countdown" role="timer" aria-label="Tempo até ao prazo de reserva" hidden></div>
+          <a class="booking-link" id="reservation-link" href="https://sasocial.ipc.pt/">Abrir SASocial <span aria-hidden="true">↗</span></a>
+          <a class="booking-rules" id="reservation-source">Regras de reserva</a>
+        </section>
+        <section class="service" aria-labelledby="service-title">
+          <h2 id="service-title">Informações da cantina</h2>
+          <div id="service-content"></div>
+        </section>
+      </aside>
+    </div>
+  </main>
+  <footer class="wrap foot">
+    <div><strong>Cantina ISEC</strong><p>Projeto independente e não oficial, para estudantes.</p></div>
+    <div class="foot-actions">
+      <button type="button" id="install" class="quiet" hidden>Instalar aplicação</button>
+      <a href="https://www.ipc.pt/acao-social/alimentacao-cantinas-cafetarias/">Alimentação · IPC ↗</a>
+      <small id="updated"></small>
+    </div>
+  </footer>
+  <dialog id="install-help">
+    <h2>Instalar a Cantina ISEC</h2>
+    <p>No Safari do iPhone, toca em Partilhar e escolhe «Adicionar ao ecrã principal». Noutros navegadores compatíveis, procura «Instalar» ou «Adicionar ao ecrã principal» no menu do navegador.</p>
+    <form method="dialog"><button class="quiet">Fechar</button></form>
+  </dialog>
+  <template id="dish-row"><div class="dish"><dt><span class="dish-icon"></span><span class="dish-label"></span></dt><dd></dd></div></template>
+</body>
+</html>
